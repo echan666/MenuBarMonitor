@@ -1,5 +1,7 @@
 # MenuBarMonitor · 极简菜单栏监控
 
+🌐 **简体中文** | [English](./README_EN.md)
+
 > 1.5MB 稳态 0% CPU 原生顶部菜单栏监控：Apple 27 Bento 面板 + 5档光学热感变色 + 免密一键释放内存
 
 ## 📥 最新版本下载
