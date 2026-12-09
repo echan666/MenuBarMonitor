@@ -2,7 +2,7 @@
 
 🌐 [简体中文](https://github.com/echan666/MenuBarMonitor#readme) | **English**
 
-> 1.5 MB native menu bar monitor with 0% idle CPU: Apple 27 Bento panel, 5-level thermal color scale, and passwordless memory purge
+> Native macOS menu bar monitor with a 1.5 MB footprint, 0% idle CPU, 5-tier thermal color shifts, and one-click memory release.
 
 ## 📥 Download Latest Release
 
@@ -13,13 +13,14 @@
 
 ## 🎬 Live Demo
 
-https://github.com/user-attachments/assets/06daa611-0cc9-4842-9784-4475c2651a50
+https://github.com/user-attachments/assets/1ffe7a68-5458-42cb-8764-0a07dcffa5af
 
 ## ✨ Key Highlights
 
-- **Highlights**: Apple 27 Bento cards and micro-capsule layout, 5-level thermal color scale, and passwordless one-click memory purge; free edition displays CPU and memory
-- **Lightweight & Native**: ~1.36 MB installer, runs locally and offline
-- **Download & Updates**: https://github.com/echan666/MenuBarMonitor/releases/latest
+- **1.5 MB Footprint & 0% Idle CPU**: Native Swift implementation engineered for Apple Silicon with negligible background overhead.
+- **Apple 27 Bento Panel**: Compact, structured menu bar popover presenting real-time system metrics at a glance.
+- **5-Tier Optical Thermal Indicators**: Menu bar visuals shift across five color stages to reflect live load and thermal state.
+- **Passwordless Memory Release**: Reclaim inactive memory with a single click and no authentication prompt.
 
 ## 🖼️ Screenshots & Overview
 
@@ -34,7 +35,7 @@ https://github.com/user-attachments/assets/06daa611-0cc9-4842-9784-4475c2651a50
 ## 📦 Release Notes (v1.1.2)
 
 - **Version**: `v1.1.2`
-- **What's New**: Native macOS menu bar system monitor (1.5 MB, 0% steady-state CPU) featuring an Apple 27 Bento layout, 5-level thermal color indicators, and passwordless one-click memory purge.
+- **What's New**: Native Apple Silicon menu bar monitoring featuring an Apple 27 Bento popover, 1.5 MB steady-state memory usage, 0% idle CPU overhead, 5-tier optical thermal color indicators, and passwordless one-click memory release.
 - **Package**: `MenuBarMonitor-v1.1.2-macOS.dmg` (1.64 MB)
 - **SHA-256**: `499320ed23854350d58838d08bc028b139c617f767ba8827952d9e8cf837a9f5`
 
