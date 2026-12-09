@@ -2,43 +2,45 @@
 
 🌐 **简体中文** | [English](./README_EN.md)
 
-> 1.5MB 稳态 0% CPU 原生顶部菜单栏监控：Apple 27 Bento 面板 + 5档光学热感变色 + 免密一键释放内存
+> 1.8MB 稳态 0% CPU 原生菜单栏监控：双页弹窗 + 运行应用一键关闭 + 独立设置页 + 免密一键释放内存
 
 ## 📥 最新版本下载
 
-- **当前版本**：`v1.1.2` · 1.64 MB（Apple Silicon M1–M6 · macOS 14.0+ 纯原生 Swift）
-- **GitHub Releases 下载**：[MenuBarMonitor v1.1.2 (.dmg)](https://github.com/echan666/MenuBarMonitor/releases/download/v1.1.2/MenuBarMonitor-v1.1.2-macOS.dmg)
+- **当前版本**：`v1.2.0` · 1.86 MB（Apple Silicon M1–M6 · macOS 14.0+ 纯原生 Swift）
+- **国内高速直链（免梯 CDN）**：[MenuBarMonitor v1.2.0 (.dmg)](https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/MenuBarMonitor-v1.2.0-macOS.dmg)
+- **GitHub Releases 下载**：[MenuBarMonitor v1.2.0 (.dmg)](https://github.com/echan666/MenuBarMonitor/releases/download/v1.2.0/MenuBarMonitor-v1.2.0-macOS.dmg)
 - **全部历史版本**：[查看 Releases](https://github.com/echan666/MenuBarMonitor/releases/latest)
-- **国内网盘备用**：[夸克网盘下载](https://pan.quark.cn/s/188b7b341ab0)
+- **国内网盘备用**：[夸克网盘下载](https://pan.quark.cn/s/153775430cfd)
 - **使用反馈与留言**：[前往版本更新与反馈专贴 (#1)](https://github.com/echan666/MenuBarMonitor/issues/1)
 
 ## 🎬 实机演示
 
-https://github.com/user-attachments/assets/1ffe7a68-5458-42cb-8764-0a07dcffa5af
+https://github.com/user-attachments/assets/52f6ada7-3223-4133-b86d-9a7a386665f4
 
 ## ✨ 核心特性
 
-- **按需采样机制**：未勾选的指标后台零轮询，Top 进程仅在下拉面板展开时异步抓取，收起即停。
-- **三重安全护栏**：内置 `1.5s` 硬超时、监测 `kern.memorystatus_vm_pressure_level` 触及预警即停（高压状态绝不强推）、Swap 增量超 `64 MB` 立刻中止并 `defer munmap` 全量归还，零误杀、零卡顿。
-- **高负载 3 秒自动毛玻璃警报**：CPU / 内存 / GPU 任一项突破 `95%` 时，菜单栏正下方滑出极简无焦点毛玻璃胶囊（`CPU 负载过高`），3 秒后自动淡出，不抢当前窗口输入焦点，并带滞回防刷屏冷却。
-- **实时联动反馈**：在卡片内直点 `释放` 时菜单保持展开，用户可亲眼看到内存数字与进度条实时回落，按钮以翠青色短闪 `✓ 1.5G`；从菜单项触发则弹出翠青色 3 秒成功胶囊提示。
+- **按需采样机制**：未勾选指标后台零轮询；运行应用多进程统计仅在弹窗展开时异步执行，收起即停。
+- **运行应用实时监控与一键关闭**：主监控页下方直接展示当前所有前台运行应用（自动排除 `Finder` 与自身），聚合统计 Chrome / 抖音 / Electron / WebKit 等多进程 Helper 的真实总内存与 CPU 占用，支持 `内存 | CPU` 排序切换。
+- **优雅退出 + 无响应自动强退**：每行右侧点击 **`关闭`** 即可原地退出应用且弹窗保持打开（方便连续清理多个高耗能应用）；若应用 2 秒内未响应，按钮自动切换为 **`强退`**（也支持按住 `Option` 点击直接强退），退出后顶部 CPU / 内存卡片实时回落。
+- **独立 Apple 27 Bento 设置页**：底部设置全部迁入独立 `设置` 页（点底栏 `设置` 或右键状态栏图标直达），分组收纳 `显示项（全部/精简/仅图标）`、`布局/单位/频率`、`负载变色/负载提醒/开机启动` 与 `授权/检查更新`。
+- **5 档光学热感色阶**（`0%–25%` 翠青 → `25%–50%` 钴蓝 → `50%–75%` 靛紫 → `75%–95%` 琥珀 → `≥95%` 绯红）+ `>95%` 3 秒无焦点毛玻璃警报胶囊。
 
 ## 🖼️ 界面与功能预览
 
-![MenuBarMonitor · Apple27主视觉横幅](https://github.com/user-attachments/assets/1a4e8fb4-e9e8-4774-bcb1-c89819f01850)
+![MenuBarMonitor · Apple27主视觉横幅](https://github.com/user-attachments/assets/28b8d28c-9ba6-4a97-9a44-6362a36f54c1)
 
-![MenuBarMonitor · 实机Bento拆解](https://github.com/user-attachments/assets/19cca905-bdf1-4f7f-a7bd-88143431b648)
+![MenuBarMonitor · 实机Bento拆解](https://github.com/user-attachments/assets/fb47d824-8b0b-40cb-8ba8-f7099dabdf74)
 
 ![MenuBarMonitor 主视觉总览](https://github.com/user-attachments/assets/f52b611d-ad89-4fb2-9878-13833316a912)
 
-![MenuBarMonitor 深色界面实机](https://github.com/user-attachments/assets/9b85456a-e612-46a8-9d6a-3a6d874bbc97)
+![MenuBarMonitor 深色界面实机](https://github.com/user-attachments/assets/4379da0a-ae1e-4f43-9aa8-4e9aaab00100)
 
-## 📦 版本更新说明（v1.1.2）
+## 📦 版本更新说明（v1.2.0）
 
-- **版本号**：`v1.1.2`
-- **更新说明**：1.5MB 稳态 0% CPU 原生顶部菜单栏监控：Apple 27 Bento 面板 + 5档光学热感变色 + 免密一键释放内存
-- **安装包**：`MenuBarMonitor-v1.1.2-macOS.dmg`（1.64 MB）
-- **SHA-256**：`499320ed23854350d58838d08bc028b139c617f767ba8827952d9e8cf837a9f5`
+- **版本号**：`v1.2.0`
+- **更新说明**：v1.2.0 全新双页原生弹窗：新增运行应用实时内存与 CPU 占用列表及一键关闭（支持无响应应用一键强退），并将全部配置项独立收纳至 Apple 27 Bento 设置页。
+- **安装包**：`MenuBarMonitor-v1.2.0-macOS.dmg`（1.86 MB）
+- **SHA-256**：`7d74d0fd9a42b4401e651c15ab40c89839a87b6236c8499ff8d3c263b9f7600f`
 
 ## 💬 使用反馈与更新动态
 
