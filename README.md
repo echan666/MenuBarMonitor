@@ -6,8 +6,8 @@
 
 ## 📥 最新版本下载
 
-- **当前版本**：`v1.1.1` · 1.36 MB（Apple Silicon M1–M6 · macOS 14.0+ 纯原生 Swift）
-- **GitHub Releases 下载**：[MenuBarMonitor v1.1.1 (.dmg)](https://github.com/echan666/MenuBarMonitor/releases/download/v1.1.1/MenuBarMonitor-v1.1.1-macOS.dmg)
+- **当前版本**：`v1.1.2` · 1.64 MB（Apple Silicon M1–M6 · macOS 14.0+ 纯原生 Swift）
+- **GitHub Releases 下载**：[MenuBarMonitor v1.1.2 (.dmg)](https://github.com/echan666/MenuBarMonitor/releases/download/v1.1.2/MenuBarMonitor-v1.1.2-macOS.dmg)
 - **全部历史版本**：[查看 Releases](https://github.com/echan666/MenuBarMonitor/releases/latest)
 - **国内网盘备用**：[夸克网盘下载](https://pan.quark.cn/s/2dea85e22ac9)
 - **使用反馈与留言**：[前往版本更新与反馈专贴 (#1)](https://github.com/echan666/MenuBarMonitor/issues/1)
@@ -42,12 +42,12 @@ https://github.com/user-attachments/assets/06daa611-0cc9-4842-9784-4475c2651a50
 
 ![MenuBarMonitor 深色界面实机](https://github.com/user-attachments/assets/9b85456a-e612-46a8-9d6a-3a6d874bbc97)
 
-## 📦 版本更新说明（v1.1.1）
+## 📦 版本更新说明（v1.1.2）
 
-- **版本号**：`v1.1.1`
-- **更新说明**：v1.1.0：Apple 27 Bento 卡片与微胶囊排版、5 档光学热感色阶、免密一键释放内存；免费版显示 CPU+内存
-- **安装包**：`MenuBarMonitor-v1.1.1-macOS.dmg`（1.36 MB）
-- **SHA-256**：`d52ed12afa30912fd63d7a9e0b36b30190aa26542a91b6835bb3277a54672321`
+- **版本号**：`v1.1.2`
+- **更新说明**：1.5MB 稳态 0% CPU 原生顶部菜单栏监控：Apple 27 Bento 面板 + 5档光学热感变色 + 免密一键释放内存
+- **安装包**：`MenuBarMonitor-v1.1.2-macOS.dmg`（1.64 MB）
+- **SHA-256**：`499320ed23854350d58838d08bc028b139c617f767ba8827952d9e8cf837a9f5`
 
 ## 💬 使用反馈与更新动态
 
