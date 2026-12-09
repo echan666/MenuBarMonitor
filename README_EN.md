@@ -1,13 +1,13 @@
-# MenuBarMonitor — Native macOS Menu Bar Telemetry
+# MenuBarMonitor
 
 🌐 [简体中文](https://github.com/echan666/MenuBarMonitor#readme) | **English**
 
-> 1.5 MB pure-Swift macOS menu bar system monitor with ~0.0% steady-state CPU — real-time CPU, Memory, GPU, Network & Disk I/O in Apple 27 Bento cards, plus passwordless 1-click memory release.
+> 1.5 MB native menu bar monitor with 0% idle CPU: Apple 27 Bento panel, 5-level thermal color scale, and passwordless memory purge
 
 ## 📥 Download Latest Release
 
-- **Latest Version**: `v1.1.1` · 1.36 MB (Apple Silicon M1–M6 · macOS 14.0+ · 100% Native Swift)
-- **Direct Installer (.dmg)**: [MenuBarMonitor v1.1.1 (.dmg)](https://github.com/echan666/MenuBarMonitor/releases/download/v1.1.1/MenuBarMonitor-v1.1.1-macOS.dmg)
+- **Latest Version**: `v1.1.2` · 1.64 MB (Apple Silicon M1–M6 · macOS 14.0+ · 100% Native Swift)
+- **Direct Installer (.dmg)**: [MenuBarMonitor v1.1.2 (.dmg)](https://github.com/echan666/MenuBarMonitor/releases/download/v1.1.2/MenuBarMonitor-v1.1.2-macOS.dmg)
 - **All Releases**: [GitHub Releases](https://github.com/echan666/MenuBarMonitor/releases/latest)
 - **Feedback & Discussions**: [Feedback & Release Thread (#1)](https://github.com/echan666/MenuBarMonitor/issues/1)
 
@@ -17,11 +17,9 @@ https://github.com/user-attachments/assets/06daa611-0cc9-4842-9784-4475c2651a50
 
 ## ✨ Key Highlights
 
-- **Pure-Swift Kernel Telemetry (~0.0% Idle CPU)**: Built natively with Swift + AppKit (`~1.4 MB`), reading Mach/IOKit counters directly so Memory metrics match macOS Activity Monitor without Dock clutter.
-- **Passwordless 1-Click Memory Release (`⌘R`)**: Reclaim purgeable and idle file cache in ~0.8s without `sudo` password prompts, protected by hard timeout, VM pressure, and Swap safety guards.
-- **Apple 27 Micro-Capsule Menu Bar**: Mix and match CPU, Memory, GPU, Network, and Disk in jitter-free tabular-numeral pills (single- or dual-row) with automatic dimming at idle `0K`.
-- **5-Stage Optical Thermal Palette & High-Load Alert**: Smooth Emerald → Cobalt → Indigo → Amber → Crimson load tiers plus a 3-second non-activating glass warning pill when any metric exceeds `95%`.
-- **Expandable Bento Dashboard**: Large focus numbers, gradient progress bars, 5-column memory breakdown (`App / Wired / Compressed / Cached / Swap`), side-by-side Network & Disk cards, and dual CPU/Memory Top process rankings.
+- **Highlights**: Apple 27 Bento cards and micro-capsule layout, 5-level thermal color scale, and passwordless one-click memory purge; free edition displays CPU and memory
+- **Lightweight & Native**: ~1.36 MB installer, runs locally and offline
+- **Download & Updates**: https://github.com/echan666/MenuBarMonitor/releases/latest
 
 ## 🖼️ Screenshots & Overview
 
@@ -33,12 +31,12 @@ https://github.com/user-attachments/assets/06daa611-0cc9-4842-9784-4475c2651a50
 
 ![MenuBarMonitor Screenshot 4](https://github.com/user-attachments/assets/7bfe95e7-72b9-4e65-a1e6-35d8a43d779f)
 
-## 📦 Release Notes (v1.1.1)
+## 📦 Release Notes (v1.1.2)
 
-- **Version**: `v1.1.1`
-- **What's New**: Apple 27 Bento dashboard cards, micro-capsule menu bar typography, 5-stage Optical Thermal palette, passwordless 1-click memory release, and free tier CPU + Memory monitoring.
-- **Package**: `MenuBarMonitor-v1.1.1-macOS.dmg` (1.36 MB)
-- **SHA-256**: `d52ed12afa30912fd63d7a9e0b36b30190aa26542a91b6835bb3277a54672321`
+- **Version**: `v1.1.2`
+- **What's New**: Native macOS menu bar system monitor (1.5 MB, 0% steady-state CPU) featuring an Apple 27 Bento layout, 5-level thermal color indicators, and passwordless one-click memory purge.
+- **Package**: `MenuBarMonitor-v1.1.2-macOS.dmg` (1.64 MB)
+- **SHA-256**: `499320ed23854350d58838d08bc028b139c617f767ba8827952d9e8cf837a9f5`
 
 ## 💬 Feedback & Updates
 
