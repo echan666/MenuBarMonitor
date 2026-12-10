@@ -6,16 +6,16 @@
 
 ## 📥 最新版本下载
 
-- **当前版本**：`v1.2.0` · 1.86 MB（Apple Silicon M1–M6 · macOS 14.0+ 纯原生 Swift）
-- **国内高速直链（免梯 CDN）**：[MenuBarMonitor v1.2.0 (.dmg)](https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/MenuBarMonitor-v1.2.0-macOS.dmg)
-- **GitHub Releases 下载**：[MenuBarMonitor v1.2.0 (.dmg)](https://github.com/echan666/MenuBarMonitor/releases/download/v1.2.0/MenuBarMonitor-v1.2.0-macOS.dmg)
+- **当前版本**：`v1.2.1` · 1.86 MB（Apple Silicon M1–M6 · macOS 14.0+ 纯原生 Swift）
+- **国内高速直链（免梯 CDN）**：[MenuBarMonitor v1.2.1 (.dmg)](https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/MenuBarMonitor-v1.2.1-macOS.dmg)
+- **GitHub Releases 下载**：[MenuBarMonitor v1.2.1 (.dmg)](https://github.com/echan666/MenuBarMonitor/releases/download/v1.2.1/MenuBarMonitor-v1.2.1-macOS.dmg)
 - **全部历史版本**：[查看 Releases](https://github.com/echan666/MenuBarMonitor/releases/latest)
-- **国内网盘备用**：[夸克网盘下载](https://pan.quark.cn/s/153775430cfd)
+- **国内网盘备用**：[夸克网盘下载](https://pan.quark.cn/s/75690b9fccb6)
 - **使用反馈与留言**：[前往版本更新与反馈专贴 (#1)](https://github.com/echan666/MenuBarMonitor/issues/1)
 
 ## 🎬 实机演示
 
-https://github.com/user-attachments/assets/52f6ada7-3223-4133-b86d-9a7a386665f4
+https://github.com/user-attachments/assets/ef112f62-8631-4ef4-80fe-e6d2ddfaf19e
 
 ## ✨ 核心特性
 
@@ -35,12 +35,12 @@ https://github.com/user-attachments/assets/52f6ada7-3223-4133-b86d-9a7a386665f4
 
 ![MenuBarMonitor 深色界面实机](https://github.com/user-attachments/assets/4379da0a-ae1e-4f43-9aa8-4e9aaab00100)
 
-## 📦 版本更新说明（v1.2.0）
+## 📦 版本更新说明（v1.2.1）
 
-- **版本号**：`v1.2.0`
-- **更新说明**：v1.2.0 全新双页原生弹窗：新增运行应用实时内存与 CPU 占用列表及一键关闭（支持无响应应用一键强退），并将全部配置项独立收纳至 Apple 27 Bento 设置页。
-- **安装包**：`MenuBarMonitor-v1.2.0-macOS.dmg`（1.86 MB）
-- **SHA-256**：`7d74d0fd9a42b4401e651c15ab40c89839a87b6236c8499ff8d3c263b9f7600f`
+- **版本号**：`v1.2.1`
+- **更新说明**：v1.2.1 紧急兼容性修复：显式锁定编译部署目标为 arm64-apple-macos14.0（Mach-O LC_BUILD_VERSION minos 14.0），彻底修复 macOS 14 Sonoma / macOS 15 Sequoia（如 M1 15.8.3）无法启动的问题，同时保留 v1.2.0 独立设置页与运行应用一键关闭。
+- **安装包**：`MenuBarMonitor-v1.2.1-macOS.dmg`（1.86 MB）
+- **SHA-256**：`fb7aee0eed8857956fec45f4284ab272eb60a375c5bad7dc26775ff02570d5f5`
 
 ## 💬 使用反馈与更新动态
 
