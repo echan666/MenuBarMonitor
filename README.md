@@ -6,11 +6,11 @@
 
 ## 📥 最新版本下载
 
-- **当前版本**：`v1.2.1` · 1.86 MB（Apple Silicon M1–M6 · macOS 14.0+ 纯原生 Swift）
-- **国内高速直链（免梯 CDN）**：[MenuBarMonitor v1.2.1 (.dmg)](https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/MenuBarMonitor-v1.2.1-macOS.dmg)
-- **GitHub Releases 下载**：[MenuBarMonitor v1.2.1 (.dmg)](https://github.com/echan666/MenuBarMonitor/releases/download/v1.2.1/MenuBarMonitor-v1.2.1-macOS.dmg)
+- **当前版本**：`v1.2.2` · 1.86 MB（Apple Silicon M1–M6 · macOS 14.0+ 纯原生 Swift）
+- **国内高速直链（免梯 CDN）**：[MenuBarMonitor v1.2.2 (.dmg)](https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/MenuBarMonitor-v1.2.2-macOS.dmg)
+- **GitHub Releases 下载**：[MenuBarMonitor v1.2.2 (.dmg)](https://github.com/echan666/MenuBarMonitor/releases/download/v1.2.2/MenuBarMonitor-v1.2.2-macOS.dmg)
 - **全部历史版本**：[查看 Releases](https://github.com/echan666/MenuBarMonitor/releases/latest)
-- **国内网盘备用**：[夸克网盘下载](https://pan.quark.cn/s/75690b9fccb6)
+- **国内网盘备用**：[夸克网盘下载](https://pan.quark.cn/s/cd5492b7ed71)
 - **使用反馈与留言**：[前往版本更新与反馈专贴 (#1)](https://github.com/echan666/MenuBarMonitor/issues/1)
 
 ## 🎬 实机演示
@@ -33,14 +33,14 @@ https://github.com/user-attachments/assets/ef112f62-8631-4ef4-80fe-e6d2ddfaf19e
 
 ![MenuBarMonitor 主视觉总览](https://github.com/user-attachments/assets/f52b611d-ad89-4fb2-9878-13833316a912)
 
-![MenuBarMonitor 深色界面实机](https://github.com/user-attachments/assets/4379da0a-ae1e-4f43-9aa8-4e9aaab00100)
+![MenuBarMonitor 深色界面实机](https://github.com/user-attachments/assets/77a0c886-fc3f-412f-91b7-b310aad6811b)
 
-## 📦 版本更新说明（v1.2.1）
+## 📦 版本更新说明（v1.2.2）
 
-- **版本号**：`v1.2.1`
-- **更新说明**：v1.2.1 紧急兼容性修复：显式锁定编译部署目标为 arm64-apple-macos14.0（Mach-O LC_BUILD_VERSION minos 14.0），彻底修复 macOS 14 Sonoma / macOS 15 Sequoia（如 M1 15.8.3）无法启动的问题，同时保留 v1.2.0 独立设置页与运行应用一键关闭。
-- **安装包**：`MenuBarMonitor-v1.2.1-macOS.dmg`（1.86 MB）
-- **SHA-256**：`fb7aee0eed8857956fec45f4284ab272eb60a375c5bad7dc26775ff02570d5f5`
+- **版本号**：`v1.2.2`
+- **更新说明**：v1.2.2 界面细节打磨：统一弹窗顶部与左右边距为 10 pt，卡片圆角调至 14 pt 与外框同心贴合；继续保持 arm64-apple-macos14.0（Mach-O minos 14.0）原生编译，全面兼容 macOS 14/15/26/27。
+- **安装包**：`MenuBarMonitor-v1.2.2-macOS.dmg`（1.86 MB）
+- **SHA-256**：`e80ace7e414bdf173a9a28ec1200a66375371a000cb9d1c672858eca350072fe`
 
 ## 💬 使用反馈与更新动态
 
