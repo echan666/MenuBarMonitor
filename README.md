@@ -6,11 +6,11 @@
 
 ## 📥 最新版本下载
 
-- **当前版本**：`v1.2.2` · 1.86 MB（Apple Silicon M1–M6 · macOS 14.0+ 纯原生 Swift）
-- **国内高速直链（免梯 CDN）**：[MenuBarMonitor v1.2.2 (.dmg)](https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/MenuBarMonitor-v1.2.2-macOS.dmg)
-- **GitHub Releases 下载**：[MenuBarMonitor v1.2.2 (.dmg)](https://github.com/echan666/MenuBarMonitor/releases/download/v1.2.2/MenuBarMonitor-v1.2.2-macOS.dmg)
+- **当前版本**：`v1.2.3` · 1.69 MB（Apple Silicon M1–M6 · macOS 14.0+ 纯原生 Swift）
+- **国内高速直链（免梯 CDN）**：[MenuBarMonitor v1.2.3 (.dmg)](https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/MenuBarMonitor-v1.2.3-macOS.dmg)
+- **GitHub Releases 下载**：[MenuBarMonitor v1.2.3 (.dmg)](https://github.com/echan666/MenuBarMonitor/releases/download/v1.2.3/MenuBarMonitor-v1.2.3-macOS.dmg)
 - **全部历史版本**：[查看 Releases](https://github.com/echan666/MenuBarMonitor/releases/latest)
-- **国内网盘备用**：[夸克网盘下载](https://pan.quark.cn/s/cd5492b7ed71)
+- **国内网盘备用**：[夸克网盘下载](https://pan.quark.cn/s/49147b2b8d91)
 - **使用反馈与留言**：[前往版本更新与反馈专贴 (#1)](https://github.com/echan666/MenuBarMonitor/issues/1)
 
 ## 🎬 实机演示
@@ -33,14 +33,14 @@ https://github.com/user-attachments/assets/ef112f62-8631-4ef4-80fe-e6d2ddfaf19e
 
 ![MenuBarMonitor 主视觉总览](https://github.com/user-attachments/assets/f52b611d-ad89-4fb2-9878-13833316a912)
 
-![MenuBarMonitor 深色界面实机](https://github.com/user-attachments/assets/77a0c886-fc3f-412f-91b7-b310aad6811b)
+![MenuBarMonitor 深色界面实机](https://github.com/user-attachments/assets/5c6a3064-95b3-42e0-b520-fb9c7cbe5d45)
 
-## 📦 版本更新说明（v1.2.2）
+## 📦 版本更新说明（v1.2.3）
 
-- **版本号**：`v1.2.2`
-- **更新说明**：v1.2.2 界面细节打磨：统一弹窗顶部与左右边距为 10 pt，卡片圆角调至 14 pt 与外框同心贴合；继续保持 arm64-apple-macos14.0（Mach-O minos 14.0）原生编译，全面兼容 macOS 14/15/26/27。
-- **安装包**：`MenuBarMonitor-v1.2.2-macOS.dmg`（1.86 MB）
-- **SHA-256**：`e80ace7e414bdf173a9a28ec1200a66375371a000cb9d1c672858eca350072fe`
+- **版本号**：`v1.2.3`
+- **更新说明**：v1.2.3 全面性能与稳定性优化：修复 Mach 主机端口长期泄漏与关闭应用瞬态复现，新增状态栏渲染缓存、休眠自动停表与运行应用悬停锁序防误关，优化浅色模式展开对比度与大内存卡片防重叠，启用全模块编译与符号精简使可执行体积缩减近 50%，全面兼容 macOS 14/15/26/27。
+- **安装包**：`MenuBarMonitor-v1.2.3-macOS.dmg`（1.69 MB）
+- **SHA-256**：`9d0c6e547c91b32a34ea1d967ea71f736c3d1265367852d41cc60a4578a13ea8`
 
 ## 💬 使用反馈与更新动态
 
