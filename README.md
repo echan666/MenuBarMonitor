@@ -15,7 +15,7 @@
 
 ## 🎬 实机演示
 
-https://github.com/user-attachments/assets/ef112f62-8631-4ef4-80fe-e6d2ddfaf19e
+https://github.com/user-attachments/assets/7c2a2f77-af2b-42fc-9d8f-c923299da9f6
 
 ## ✨ 核心特性
 
