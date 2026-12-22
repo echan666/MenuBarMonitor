@@ -1,48 +1,49 @@
-# MenuBarMonitor v1.3.0
+# MenuBarMonitor
 
 🌐 [简体中文](https://github.com/echan666/MenuBarMonitor#readme) | **English**
 
-> 1.78 MB native menu bar monitor at 0.0% idle CPU: AppleSMC fan control, dual-page popover, one-click app quit, and passwordless memory purge
+> 1.81 MB native menu bar monitor at 0.0% idle CPU: five-tier thermal tracking, AppleSMC fan control, one-click app quit, and passwordless memory purge
 
 ## 📥 Download Latest Release
 
-- **Latest Version**: `v1.3.0` · 1.78 MB (Apple Silicon M1–M6 · macOS 14.0+ · 100% Native Swift)
-- **Direct Installer (.dmg)**: [MenuBarMonitor v1.3.0 (.dmg)](https://github.com/echan666/MenuBarMonitor/releases/download/v1.3.0/MenuBarMonitor-v1.3.0-macOS.dmg)
-- **Global Mirror (jsDelivr CDN)**: [MenuBarMonitor v1.3.0 (.dmg)](https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/MenuBarMonitor-v1.3.0-macOS.dmg)
+- **Latest Version**: `v1.3.1` · 1.81 MB (Apple Silicon M1–M6 · macOS 14.0+ · 100% Native Swift)
+- **Direct Installer (.dmg)**: [MenuBarMonitor v1.3.1 (.dmg)](https://github.com/echan666/MenuBarMonitor/releases/download/v1.3.1/MenuBarMonitor-v1.3.1-macOS.dmg)
+- **Global Mirror (jsDelivr CDN)**: [MenuBarMonitor v1.3.1 (.dmg)](https://cdn.jsdelivr.net/gh/echan666/ecmacstudio-releases@main/MenuBarMonitor-v1.3.1-macOS.dmg)
 - **All Releases**: [GitHub Releases](https://github.com/echan666/MenuBarMonitor/releases/latest)
 - **Feedback & Discussions**: [Feedback & Release Thread (#1)](https://github.com/echan666/MenuBarMonitor/issues/1)
 
 ## 🎬 Live Demo
 
-https://github.com/user-attachments/assets/7c2a2f77-af2b-42fc-9d8f-c923299da9f6
+https://github.com/user-attachments/assets/b6d7e312-ece1-43ae-bd4a-c143dd6a3099
 
 ## ✨ Key Highlights
 
-- **Native AppleSMC Fan Control**: Real-time RPM monitoring with Auto, Cool, and Max presets, a 100 RPM custom slider, one-time helper daemon authorization (v1.3.0-r2) with one-click uninstall, and automatic hiding on fanless Macs.
-- **Sustained High-RPM Stability**: Fixed asynchronous M6 F0Tg propagation and socket O_NONBLOCK race conditions, with automatic fallback to system control on .critical temperatures or app exit.
-- **Refined Popover Contrast**: Improved floating capsule legibility (Monitor, Settings, Quit, Back) on dark backgrounds while keeping a borderless Apple Graphite dark appearance.
-- **Lightweight Apple Silicon Build**: 1.78 MB arm64-apple-macos14.0 binary (Mach-O minos 14.0) supporting macOS 14/15/26/27 at 0.0% idle CPU.
+- Privilege-free **AppleSMC** multi-sensor discovery for CPU average/peak, GPU, SSD, and battery temperatures, including fanless models
+- Five-tier thermal scale with a full-width anchored 5-segment gradient bar and optional menu bar **TMP** micro-pill
+- Configurable high-temperature alerts (**Off / 85°C / 90°C / 95°C**) with **5°C** hysteresis and **30s** cooldown
+- Symmetric two-row **Display Items** layout in Settings, while keeping the **v1.3.0-r2** fan helper without re-authorization
 
 ## 🖼️ Screenshots & Overview
 
-![MenuBarMonitor Dark Mode Dashboard](https://github.com/user-attachments/assets/def52ab6-fdb5-438d-9c74-942e76b30258)
+![MenuBarMonitor Dark Mode Dashboard](https://github.com/user-attachments/assets/e3e0d788-58fb-46fe-9abc-de8daf876e02)
 
 ![MenuBarMonitor Menu Bar Optical Thermal Tiers](https://github.com/user-attachments/assets/b445e225-de39-4678-8548-fa4aac306aca)
 
-![MenuBarMonitor Light Mode Dashboard](https://github.com/user-attachments/assets/0b784951-acbd-46ab-a4e6-38ffd2d5f9b0)
+![MenuBarMonitor Light Mode Dashboard](https://github.com/user-attachments/assets/8b4cc1af-35f2-473c-8a61-57bbfab7c9b9)
 
 ![MenuBarMonitor Screenshot 4](https://github.com/user-attachments/assets/7bfe95e7-72b9-4e65-a1e6-35d8a43d779f)
 
-## 📦 Release Notes (v1.3.0)
+## 📦 Release Notes (v1.3.1)
 
-- **Version**: `v1.3.0`
-- **What's New**: MenuBarMonitor v1.3.0 (1.78 MB · Apple Silicon · macOS 14.0+):
-- Added native AppleSMC fan speed monitoring and one-time authorized fan control (Auto / Cool / Max presets plus a 100 RPM step custom slider). Requires administrator authorization once to install the local helper daemon (v1.3.0-r2), with passwordless control afterward and one-click uninstall in Settings; automatically hidden on fanless Macs.
-- Fixed a 2-second fallback regression caused by asynchronous M6 F0Tg propagation and a socket O_NONBLOCK race condition, maintaining sustained high-RPM stability, with built-in .critical high-temperature and exit auto-restore to system control.
-- Improved contrast for floating capsule controls (Monitor / Settings / Quit / Back) against dark backgrounds in both light and dark popovers, preserving the borderless Apple Graphite style in dark mode.
-- Maintains arm64-apple-macos14.0 (Mach-O minos 14.0) compatibility across macOS 14/15/26/27 with 0.0% idle CPU usage.
-- **Package**: `MenuBarMonitor-v1.3.0-macOS.dmg` (1.78 MB)
-- **SHA-256**: `5f8c166c99e742a276a3841c4b3322bdf4f2a6615d754a149817107821dca8d7`
+- **Version**: `v1.3.1`
+- **What's New**: v1.3.1 adds privilege-free AppleSMC multi-sensor thermal monitoring:
+- Dynamically discovers and samples CPU average, CPU peak, GPU, SSD, and battery temperatures (with automatic fallback on notebooks), including fanless Macs
+- Features a five-tier thermal color scale (Ice Blue → Clear Blue → Warm Gold → Deep Orange → Crimson Red) with a full-width anchored 5-segment gradient bar
+- Optional TMP micro-pill in the menu bar and a balanced two-row layout for Display Items in Settings
+- High-temperature alerts (Off / 85°C / 90°C / 95°C) with 5°C hysteresis and a 30s cooldown to prevent repeated notifications
+- Fan helper remains on v1.3.0-r2 with no re-authorization required after upgrading (1.81 MB, arm64-apple-macos14.0, compatible with macOS 14–27)
+- **Package**: `MenuBarMonitor-v1.3.1-macOS.dmg` (1.81 MB)
+- **SHA-256**: `7eeec1815ebfa29253fa13b6cf57200a230239f2c9c244f7af088f8cced4287a`
 
 ## 💬 Feedback & Updates
 
